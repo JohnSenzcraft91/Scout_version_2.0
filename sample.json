@@ -1,0 +1,974 @@
+Output
+
+{
+    "response": {
+        "appInfo": "classifierAPI",
+        "version": "2.0",
+        "timeStamp": "2025-04-22T09:45:02.804084+00:00",
+        "docCategory": "Text",
+        "docType": "structured",
+        "mimeType": "Application/json",
+        "clientID": "C0001",
+        "requestID": null,
+        "findings": {
+            "aggregatedScore": {
+                "total_field_count": 17,
+                "sensitive_field_count": 17,
+                "sensitive_field_expected": [
+                    "ip_address",
+                    "ban_no",
+                    "ethnicity",
+                    "card_expiry",
+                    "gender",
+                    "pan_no",
+                    "address",
+                    "driverlicense_no",
+                    "phone_no",
+                    "dob",
+                    "state_id",
+                    "cvv_no",
+                    "full_name",
+                    "ssn_no",
+                    "passport_number",
+                    "religion",
+                    "email_id",
+                    "geo_location"
+                ],
+                "sensitive_field_found": [
+                    "ip_address",
+                    "ethnicity",
+                    "card_expiry",
+                    "gender",
+                    "pan_no",
+                    "name",
+                    "address",
+                    "driverlicense_no",
+                    "phone_no",
+                    "dob",
+                    "state_id",
+                    "cvv_no",
+                    "passport_number",
+                    "ssn_no",
+                    "religion",
+                    "email_id",
+                    "geo_location"
+                ]
+            },
+            "fields": [
+                {
+                    "fieldName": "FULL_NAME",
+                    "policyLabel": "name",
+                    "fieldValue": "Ebonie Becker",
+                    "confidenceScore": 0.9958551526069641,
+                    "location": {
+                        "objectMap": "prsnlinfo.name",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "0",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "DOB",
+                    "policyLabel": "dob",
+                    "fieldValue": "1986-10-18",
+                    "confidenceScore": 0.9350885152816772,
+                    "location": {
+                        "objectMap": "prsnlinfo.DOB",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "GENDER",
+                    "policyLabel": "gender",
+                    "fieldValue": "Female",
+                    "confidenceScore": 0.9593784809112549,
+                    "location": {
+                        "objectMap": "prsnlinfo.gender",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "ETHNICITY",
+                    "policyLabel": "ethnicity",
+                    "fieldValue": "Black or African American",
+                    "confidenceScore": 0.788239598274231,
+                    "location": {
+                        "objectMap": "prsnlinfo.ethenicity",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "RELIGION",
+                    "policyLabel": "religion",
+                    "fieldValue": "Islam",
+                    "confidenceScore": 0.9320177435874939,
+                    "location": {
+                        "objectMap": "prsnlinfo.religion",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "ADDRESS",
+                    "policyLabel": "address",
+                    "fieldValue": "Apt. 390 94353 Clayton Run, North Arturoberg, TN 39207-5733",
+                    "confidenceScore": 0.735123336315155,
+                    "location": {
+                        "objectMap": "cntInfo.address",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "EMAIL_ADDRESS",
+                    "policyLabel": "email_id",
+                    "fieldValue": "danny.anderson@gmail.com",
+                    "confidenceScore": 0.9959903359413147,
+                    "location": {
+                        "objectMap": "cntInfo.email",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "PHONE_NUMBER",
+                    "policyLabel": "phone_no",
+                    "fieldValue": "+1-524-826-7268",
+                    "confidenceScore": 0.8257328271865845,
+                    "location": {
+                        "objectMap": "cntInfo.contact",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "SOCIAL_SECURITY_NUMBER",
+                    "policyLabel": "ssn_no",
+                    "fieldValue": "547-83-2484",
+                    "confidenceScore": 0.3146524131298065,
+                    "location": {
+                        "objectMap": "idnt.ssn",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "1"
+                },
+                {
+                    "fieldName": "STATE_ID",
+                    "policyLabel": "state_id",
+                    "fieldValue": "19048502",
+                    "confidenceScore": 0.6297496557235718,
+                    "location": {
+                        "objectMap": "idnt.state_id",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "DRIVERS_LICENSE_NUMBER",
+                    "policyLabel": "driverlicense_no",
+                    "fieldValue": "A6479101",
+                    "confidenceScore": 0.3925929665565491,
+                    "location": {
+                        "objectMap": "idnt.drLicInfo.license_no",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "1"
+                },
+                {
+                    "fieldName": "PASSPORT_NUMBER",
+                    "policyLabel": "passport_number",
+                    "fieldValue": "L37931990",
+                    "confidenceScore": 0.5939265489578247,
+                    "location": {
+                        "objectMap": "idnt.psport_info.passport_no",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "1"
+                },
+                {
+                    "fieldName": "PAN",
+                    "policyLabel": "pan_no",
+                    "fieldValue": "6011 5551 6889 9935",
+                    "confidenceScore": 0.7235666513442993,
+                    "location": {
+                        "objectMap": "fncialInfo.debit",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "CVV",
+                    "policyLabel": "cvv_no",
+                    "fieldValue": "660",
+                    "confidenceScore": 0.9608497023582458,
+                    "location": {
+                        "objectMap": "fncialInfo.crd_info.cvv",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "CARD_EXPIRY",
+                    "policyLabel": "card_expiry",
+                    "fieldValue": "11/2027",
+                    "confidenceScore": 0.919838011264801,
+                    "location": {
+                        "objectMap": "fncialInfo.crd_info.expiry_date",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "GEOLOCATION",
+                    "policyLabel": "geo_location",
+                    "fieldValue": "52.135865\\u00b0 N, 4.7450206\\u00b0 W",
+                    "confidenceScore": 0.670003354549408,
+                    "location": {
+                        "objectMap": "loctn_info.geo-location",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "IP_ADDRESS",
+                    "policyLabel": "ip_address",
+                    "fieldValue": "65.111.80.118",
+                    "confidenceScore": 0.756442129611969,
+                    "location": {
+                        "objectMap": "loctn_info.IP",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                }
+            ]
+        },
+        "master_end_to_end_time": 2.483
+    }
+}
+
+
+{
+    "response": {
+        "appInfo": "classifierAPI",
+        "version": "2.0",
+        "timeStamp": "2025-04-22T10:31:17.024357+00:00",
+        "docCategory": "Text",
+        "docType": "structured",
+        "mimeType": "Application/json",
+        "clientID": "C0001",
+        "requestID": null,
+        "findings": {
+            "aggregatedScore": {
+                "total_field_count": 17,
+                "sensitive_field_count": 17,
+                "sensitive_field_expected": [
+                    "dob",
+                    "address",
+                    "ban_no",
+                    "card_expiry",
+                    "religion",
+                    "full_name",
+                    "ethnicity",
+                    "driverlicense_no",
+                    "passport_number",
+                    "state_id",
+                    "cvv_no",
+                    "email_id",
+                    "pan_no",
+                    "phone_no",
+                    "ssn_no",
+                    "gender",
+                    "geo_location",
+                    "ip_address"
+                ],
+                "sensitive_field_found": [
+                    "dob",
+                    "address",
+                    "card_expiry",
+                    "ethnicity",
+                    "name",
+                    "driverlicense_no",
+                    "passport_number",
+                    "state_id",
+                    "pan_no",
+                    "email_id",
+                    "ip_address",
+                    "phone_no",
+                    "religion",
+                    "gender",
+                    "geo_location",
+                    "ssn_no",
+                    "cvv_no"
+                ]
+            },
+            "fields": [
+                {
+                    "fieldName": "FULL_NAME",
+                    "policyLabel": "name",
+                    "fieldValue": "Ebonie Becker",
+                    "confidenceScore": 0.9988985061645508,
+                    "location": {
+                        "objectMap": "prsnlinfo.name",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "0",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "DOB",
+                    "policyLabel": "dob",
+                    "fieldValue": "1986-10-18",
+                    "confidenceScore": 0.9228201508522034,
+                    "location": {
+                        "objectMap": "prsnlinfo.DOB",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "GENDER",
+                    "policyLabel": "gender",
+                    "fieldValue": "Female",
+                    "confidenceScore": 0.9902507066726685,
+                    "location": {
+                        "objectMap": "prsnlinfo.gender",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "ETHNICITY",
+                    "policyLabel": "ethnicity",
+                    "fieldValue": "Black or African American",
+                    "confidenceScore": 0.9449139833450317,
+                    "location": {
+                        "objectMap": "prsnlinfo.ethenicity",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "RELIGION",
+                    "policyLabel": "religion",
+                    "fieldValue": "Islam",
+                    "confidenceScore": 0.9678277373313904,
+                    "location": {
+                        "objectMap": "prsnlinfo.religion",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "ADDRESS",
+                    "policyLabel": "address",
+                    "fieldValue": "Apt. 390 94353 Clayton Run, North Arturoberg, TN 39207-5733",
+                    "confidenceScore": 0.8121707439422607,
+                    "location": {
+                        "objectMap": "cntInfo.address",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "EMAIL_ADDRESS",
+                    "policyLabel": "email_id",
+                    "fieldValue": "danny.anderson@gmail.com",
+                    "confidenceScore": 0.9994275569915771,
+                    "location": {
+                        "objectMap": "cntInfo.email",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "PHONE_NUMBER",
+                    "policyLabel": "phone_no",
+                    "fieldValue": "+1-524-826-7268",
+                    "confidenceScore": 0.9987651109695435,
+                    "location": {
+                        "objectMap": "cntInfo.contact",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "SOCIAL_SECURITY_NUMBER",
+                    "policyLabel": "ssn_no",
+                    "fieldValue": "547-83-2484",
+                    "confidenceScore": 0.9689427018165588,
+                    "location": {
+                        "objectMap": "idnt.ssn",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "STATE_ID",
+                    "policyLabel": "state_id",
+                    "fieldValue": "19048502",
+                    "confidenceScore": 0.9488227367401123,
+                    "location": {
+                        "objectMap": "idnt.state_id",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "DRIVERS_LICENSE_NUMBER",
+                    "policyLabel": "driverlicense_no",
+                    "fieldValue": "A6479101",
+                    "confidenceScore": 0.8376566767692566,
+                    "location": {
+                        "objectMap": "idnt.drLicInfo.license_no",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "PASSPORT_NUMBER",
+                    "policyLabel": "passport_number",
+                    "fieldValue": "L37931990",
+                    "confidenceScore": 0.9793343544006348,
+                    "location": {
+                        "objectMap": "idnt.psport_info.passport_no",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "PAN",
+                    "policyLabel": "pan_no",
+                    "fieldValue": "6011 5551 6889 9935",
+                    "confidenceScore": 0.9130996465682983,
+                    "location": {
+                        "objectMap": "fncialInfo.debit",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "CVV",
+                    "policyLabel": "cvv_no",
+                    "fieldValue": "660",
+                    "confidenceScore": 0.9842340350151062,
+                    "location": {
+                        "objectMap": "fncialInfo.crd_info.cvv",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "CARD_EXPIRY",
+                    "policyLabel": "card_expiry",
+                    "fieldValue": "11/2027",
+                    "confidenceScore": 0.9953352808952332,
+                    "location": {
+                        "objectMap": "fncialInfo.crd_info.expiry_date",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "GEOLOCATION",
+                    "policyLabel": "geo_location",
+                    "fieldValue": "52.135865\\u00b0 N, 4.7450206\\u00b0 W",
+                    "confidenceScore": 0.9051579833030701,
+                    "location": {
+                        "objectMap": "loctn_info.geo-location",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                },
+                {
+                    "fieldName": "IP_ADDRESS",
+                    "policyLabel": "ip_address",
+                    "fieldValue": "65.111.80.118",
+                    "confidenceScore": 0.9566131830215454,
+                    "location": {
+                        "objectMap": "loctn_info.IP",
+                        "byteRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "charRange": {
+                            "start": null,
+                            "end": null
+                        },
+                        "positionIndex": {
+                            "x": null,
+                            "y": null,
+                            "width": null,
+                            "height": null
+                        }
+                    },
+                    "expectedFieldInContext": "1",
+                    "possibleFalsePositive": "0"
+                }
+            ]
+        },
+        "master_end_to_end_time": 1.61
+    }
+}
