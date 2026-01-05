@@ -1,11 +1,1 @@
-newspaper3k
-lxml_html_clean
-openai>=1.44.0
-langchain>=0.2.26
-langchain-community>=0.2.24
-langchain-openai>=0.1.33
-langchain-pinecone>=0.1.7
-pymilvus
-openpyxl
 mysql-connector-python
-datetime
